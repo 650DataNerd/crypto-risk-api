@@ -11,6 +11,8 @@ class Settings(BaseSettings):
     access_token_expire_minutes: int
     testing: bool = False
     redis_url: str
+    debug: bool = False
+    
 
     model_config = SettingsConfigDict(env_file=".env")
 
